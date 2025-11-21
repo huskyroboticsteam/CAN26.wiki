@@ -19,6 +19,12 @@ A domain broadcast can be done by addressing a single domain and setting the UUI
 
 When sending a message to an individual device, it will only check the UUID bits. Therefore you can send a message to a device without knowing all its domains.
 
+<img src="https://github.com/user-attachments/assets/fef01016-9161-40b2-958e-9143280fc88b"
+     alt="11-bit Address Graphic"
+     width="100%">
+
+> 11-bit address breakdown
+
 # UUID 🟠 
 The UUID’s will be assigned according to the following convention. This is a purely organizational concept. Note lower groups are higher priority as 0s win arbitration in the CAN protocol.
 
@@ -34,7 +40,6 @@ The UUID’s will be assigned according to the following convention. This is a p
 | 0x7X    | Low Priority Reserve|
 
 > Examples: Jetson = 0x01 | BMS = 0x21 | Chassis Power Distro = 0x22
-
 
 # Command ID 🔵  
 
