@@ -1,6 +1,8 @@
 This is the HayCAN 2026 Library Wiki, which lists how we interpret the addresses and data packets transmitted by the CAN communication protocol.
 
-[Picture of CAN Packet, color coded]
+<img width="392" height="61" alt="Abstracted CAN Packet drawio" src="https://github.com/user-attachments/assets/9049f637-40ff-49ce-972b-a329788f9743" />
+
+
 
 # Domains 🔴 
 The biggest update for our 2026 CAN rover protocol is to group not by devices, but by **domains**. 
