@@ -1,6 +1,6 @@
 * [Home](https://github.com/huskyroboticsteam/CAN26/wiki) 🏠
   * [CAN Deeper Dive](https://github.com/huskyroboticsteam/CAN26/wiki/CAN-Deeper-Dive) 🥫 
-* [UUIDs] 🏷️ 
+* [UUIDs](https://github.com/huskyroboticsteam/CAN26/wiki/UUIDs-%F0%9F%8F%B7%EF%B8%8F) 🏷️ 
 * Power Domain 🔋 
 * Motor Domain 💨 
 * Peripheral Domain 🥽 
