@@ -1,6 +1,6 @@
 This is the HayCAN 2026 Library Wiki, which lists how we interpret the addresses and data packets transmitted by the CAN communication protocol.
 
-<img src="https://github.com/user-attachments/assets/97fe3b7f-e2bc-4d54-8008-f55c7dfd81c0"
+<img src="https://github.com/user-attachments/assets/ec09c8fd-f8f0-4c76-80b2-fd6a384441f0"
      alt="Abstracted CAN Packet Diagram"
      width="100%">
 
