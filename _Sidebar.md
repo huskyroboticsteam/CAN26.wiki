@@ -3,5 +3,5 @@
 * [UUIDs](https://github.com/huskyroboticsteam/CAN26/wiki/UUIDs-%F0%9F%8F%B7%EF%B8%8F) 🏷️ 
 * [Power Domain](https://github.com/huskyroboticsteam/CAN26/wiki/Power-Domain) 🔋 
 * [Motor Domain](https://github.com/huskyroboticsteam/CAN26/wiki/Motor-Domain) 💨 
-* [Peripheral Domain]() 🥽 
+* [Peripheral Domain](https://github.com/huskyroboticsteam/CAN26/wiki/Peripheral-Domain) 🥽 
 * [Our Boards]() 🪟 
