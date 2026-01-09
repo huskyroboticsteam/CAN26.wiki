@@ -41,6 +41,9 @@ The UUID’s will be assigned according to the following convention. This is a p
 
 > Examples: Jetson = 0x01 | BMS = 0x21 | Chassis Power Distro = 0x22
 
+# Packet Data 🟢 
+
+
 # Command ID 🔵  
 
 [Command ID breakdown picture, 1 bit ACK request, 7 bit packetID]
@@ -51,6 +54,6 @@ The 1st byte of every packet (after address bits) will be the command ID. Comman
 
 All commands will have a corresponding acknowledgement possible. The response packet format will be specified in the wiki. If the sender sets the ACK bit high, the receiver must respond (assuming they belong to the domain corresponding to that command).
 
-# Packet Data 🟢 
+
 
 
