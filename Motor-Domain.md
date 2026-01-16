@@ -1,77 +1,33 @@
 > **Last Updated:** 1/15/2026  
-> **Applies To:** HayCAN 2026 Rover Protocol  
-> **Bit position in 11-bit ID:** Bit 10  
+> **Bit position in 11-bit ID:** 10
 
-## Overview 💨
-The **Motor Domain 💨** defines packets for any board that controls motors (BLDC, DC, actuators, etc.).
+## Motor Domain 💨 
 
-- **Who implements this domain:** TODO
-- **Supported control modes:** TODO (duty, velocity, position, current, etc.)
-- **Priority behaviors:** TODO (what must be fast/real-time)
-
----
-
-## Required Packets (Must Implement) 🔴
-| PacketID (7-bit) | Name | Direction | ACK Default | Rate | Purpose |
-|---|---|---:|---:|---:|---|
-| TODO | Set Output / Setpoint | Master→Device | Optional | TODO | TODO |
-| TODO | Motor Telemetry | Device→Master | Never | TODO | TODO |
-| TODO | Stop / Disable | Master→Device | Optional | TODO | TODO |
+### Packet Format (8 bytes)
+- **Byte 0:** Command ID = `ACK_REQ (1b) | PacketID (7b)`
+- **Byte 1:** Sender ID
+- **Bytes 2–7:** **6 Data Bytes** (domain-defined)
 
 ---
 
-## Command Formats 🟢
-### Control Command: TODO (PacketID: TODO) 🔵
-**When used:** TODO (teleop, autonomy, startup)  
-**Payload:**
-| Byte | Field | Type | Units | Notes |
-|---:|---|---|---|---|
-| 0 | Command ID | bitfield | - | `ACK_REQ | PacketID` |
-| 1 | Channel / Motor Index | u8 | - | TODO |
-| 2–3 | Setpoint | i16 / u16 | TODO | scaling TODO |
-| 4 | Mode | u8 | enum | 0=duty, 1=vel, 2=pos, ... |
-| 5 | Enable Flags | u8 | bitfield | TODO |
-| 6–7 | Reserved / CRC / extra | TODO | TODO | TODO |
+## Required Packets
+Any device that claims the Motor Domain bit **must** implement all packets listed here.
 
-**Receiver behavior:**  
-- TODO (apply mode, clamp, ramping)  
-- TODO (timeout behavior)
+> **How to use this table:**  
+> - Put the **packet type/name** and **PacketID**  
+> - Define what each of the **6 data bytes (B2–B7)** mean for that packet  
+> - Sender ID is always **Byte 1** and Command ID is always **Byte 0**
 
-**ACK / Response (if ACK_REQ = 1):** TODO
+| Packet Type / Name | PacketID (7-bit) | Dir | ACK? | **B2 (Data0)** | **B3 (Data1)** | **B4 (Data2)** | **B5 (Data3)** | **B6 (Data4)** | **B7 (Data5)** | Notes |
+|---|---:|---:|:---:|---|---|---|---|---|---|---|
+| TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO |
+| TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO |
+| TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO |
+
+**Dir legend:** Master→Device, Device→Master, Broadcast  
+**ACK?** If `ACK_REQ=1`, receiver must respond with the specified response packet.
 
 ---
 
-## Timing & Watchdogs ⏱️
-Define what happens if commands stop arriving.
-
-- **Command timeout:** TODO ms  
-- **Fail-safe action:** TODO (stop all motors, hold, brake, coast)  
-- **Recovery rule:** TODO
-
----
-
-## Telemetry & Diagnostics 📈
-### Telemetry Packet: TODO (PacketID: TODO)
-| Field | Type | Units | Notes |
-|---|---|---|---|
-| TODO | TODO | TODO | TODO |
-
-### Diagnostics
-| Diagnostic | Trigger | Report Method | Notes |
-|---|---|---|---|
-| TODO | TODO | TODO | TODO |
-
----
-
-## Faults & Safety 🧯
-| Fault | Condition | Severity | Action |
-|---|---|---|---|
-| TODO | TODO | TODO | TODO |
-
----
-
-## Examples ✅
-### Example — Set Motor 2 Velocity
-- **ID:** TODO  
-- **Data:** TODO  
-- **Expected behavior:** TODO
+**Additional Info**  
+In progress
