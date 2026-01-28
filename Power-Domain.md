@@ -10,7 +10,7 @@
 
 ---
 
-## Required Packets
+## Packets
 Any device that claims the Power Domain bit **must** implement all packets listed here.
 
 > **How to use this table:**  
@@ -20,8 +20,6 @@ Any device that claims the Power Domain bit **must** implement all packets liste
 
 | Packet Type / Name | PacketID (7-bit) | Dir | ACK? | **B2 (Data0)** | **B3 (Data1)** | **B4 (Data2)** | **B5 (Data3)** | **B6 (Data4)** | **B7 (Data5)** | Notes |
 |---|---:|---:|:---:|---|---|---|---|---|---|---|
-| TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO |
-| TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO |
 | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO | TODO |
 
 **Dir legend:** Master→Device, Device→Master, Broadcast  
