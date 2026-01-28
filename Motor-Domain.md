@@ -31,7 +31,7 @@ Any device that claims the Motor Domain bit is expected to implement some number
 | BLDC_GetEncoderEstimates | 0x0D | Master→Device | BLDC_EncoderEstimates | encoderID |
 | BLDC_EncoderEstimates | 0x0E | Device→Master | | position (LSB) | -> | position (MSB) | velocity (LSB) | -> | velocity (MSB) |
 
-**Dir legend:** Master→Device, Device→Master, Broadcast 
+**Dir legend:** Master→Device, Device→Master
 
 **ACK** If `ACK_REQ=1`, receiver must respond with the specified response packet, if no response packet is specified, the general acknowledgement packet should be used.
 
