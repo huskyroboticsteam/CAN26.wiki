@@ -10,7 +10,7 @@
 
 ---
 
-## Required Packets
+## Packets
 Any device that claims the Motor Domain bit is expected to implement some number of the packets listed here (Depending on the motor type).
 
 > **How to use this table:**  
