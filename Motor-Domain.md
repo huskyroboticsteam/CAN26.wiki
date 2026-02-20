@@ -30,6 +30,7 @@ Any device that claims the Motor Domain bit is expected to implement some number
 | BLDC_DirectReadResult | 0x0C | Device→Master | | endpointID (LSB) | endpointID (MSB) | value (LSB) | -> | -> | value (MSB) |
 | BLDC_GetEncoderEstimates | 0x0D | Master→Device | BLDC_EncoderEstimates | encoderID |
 | BLDC_EncoderEstimates | 0x0E | Device→Master | | position (LSB) | -> | position (MSB) | velocity (LSB) | -> | velocity (MSB) |
+| BLDC_SetAxisState | 0x11 | Master→Device | | axisState (LSB) | -> | -> | axisState (MSB) |
 
 **Dir legend:** Master→Device, Device→Master
 
