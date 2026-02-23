@@ -20,7 +20,7 @@ All devices must support all packets listed here.
 | Packet Type / Name | PacketID (7-bit) | Dir | ACK | **B2 (Data0)** | **B3 (Data1)** | **B4 (Data2)** | **B5 (Data3)** | **B6 (Data4)** | **B7 (Data5)** | Notes |
 |---|---:|---:|:---:|---|---|---|---|---|---|---|
 | EStop | 0x00 | Master→Device | |
-| Acknowledge | 0x01 | Device→Master | | failure | | | | | | The general acknowledgement packet |
+| Acknowledge | 0x01 | Device→Master | | failure | commandId | | | | | The general acknowledgement packet |
 | HeartBeat | 0x02 | Device→Master | | error | state |
 | GetFirmwareVersion | 0x03 | Master→Device | FirmwareVersion |
 | FirmwareVersion | 0x04 | Device→Master | | versionID (LSB) | versionID (MSB) | name[0] | name[1] | name[2] | name[3] |
