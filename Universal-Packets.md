@@ -21,7 +21,7 @@ All devices must support all packets listed here.
 |---|---:|---:|:---:|---|---|---|---|---|---|---|
 | EStop | 0x00 | Master→Device | |
 | Acknowledge | 0x01 | Device→Master | | failure | commandId | | | | | The general acknowledgement packet |
-| HeartBeat | 0x02 | Device→Master | | error | state |
+| HeartBeat | 0x02 | Device→Master | | error (LSB) | -> | -> | error(MSB) | state |
 | GetFirmwareVersion | 0x03 | Master→Device | FirmwareVersion |
 | FirmwareVersion | 0x04 | Device→Master | | versionID (LSB) | versionID (MSB) | name[0] | name[1] | name[2] | name[3] |
 
